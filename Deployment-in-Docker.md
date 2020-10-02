@@ -47,7 +47,7 @@ Follow the official guide or other instructions.
 
 https://clang.llvm.org/docs/ThreadSanitizer.html
 
-https://github.com/passlab/RaceDetectionService/blob/master/tools_output/README.md
+https://github.com/RaceDetectionService/RaceDetectionService_Server/blob/master/tools_output/README.md
 
 #### Flask development
 
